@@ -5,7 +5,7 @@ const rub = (n, k = true) => (n < 0 ? '−' : '') + Math.abs(n).toLocaleString('
 const SEJ = new Date(2027, 0, 15, 21, 20); // в примере пятничный вечер, день магазина уже виден целиком
 const den = (d, v = { day: 'numeric', month: 'long' }) => { const t = new Date(SEJ); t.setDate(t.getDate() + d); return t.toLocaleDateString('ru-RU', v); };
 const TIHO = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const SPOSOB = { sbp: { im: 'СБП', st: .7, dni: 0, kogda: 'сегодня до 23:00' }, karta: { im: 'Карта', st: 2.6, dni: 1, kogda: 'завтра в 10:00' }, rass: { im: 'Рассрочка', st: 4.5, dni: 2, kogda: 'послезавтра в 10:00' } };
+const SPOSOB = { sbp: { im: 'СБП', st: .7, dni: 0, kogda: 'сегодня до 23:00' }, karta: { im: 'Карта', st: 2.4, dni: 1, kogda: 'завтра в 10:00' }, rass: { im: 'Рассрочка', st: 4.5, dni: 2, kogda: 'послезавтра в 10:00' } };
 
 /* Рисунок платежа. На банкнотах сумму защищает гильош, сетка тонких кривых. Здесь он строится из самой суммы
    и номера: у каждого платежа свой, и глаз узнаёт операцию в списке раньше, чем прочитает цифры. */
